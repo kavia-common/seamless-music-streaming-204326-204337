@@ -1,0 +1,4 @@
+{
+    "command": "npm run test",
+    "working_directory": "/home/kavia/workspace/code-generation/seamless-music-streaming-204326-204337/music_streaming_app_frontend"
+}
